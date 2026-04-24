@@ -1,0 +1,8 @@
+from itertools import combinations
+from math import comb
+n = int(input())
+letters = "".join(input().split())[:n]
+k = int(input())
+tot = comb(n, k)
+cnt = sum('a' in i for i in combinations(letters, k))
+print(f'{(cnt/tot):.3f}')
